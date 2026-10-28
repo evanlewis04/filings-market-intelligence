@@ -1,5 +1,13 @@
 # Pinned hosted demo
 
+**Publication status, October 28, 2026:** PRs
+[#19](https://github.com/evanlewis04/financial-filing-market-intelligence/pull/19)
+and [#20](https://github.com/evanlewis04/financial-filing-market-intelligence/pull/20)
+are merged into `main`. The signing repair, final review and publication are
+complete. Historical pending-signing/publication notes below are superseded by
+this status. Public-host acceptance remains unverified. For another computer,
+use the [new-machine handoff](NEW_MACHINE_HANDOFF.md).
+
 The hosted entrypoint is `deploy/streamlit_app.py`. It requires `APP_PASSWORD`
 before loading the corpus or exposing query/answer controls. The existing local
 entrypoint remains available. Provider keys are bridged from server-owned

@@ -61,6 +61,10 @@ market feed.
 A pinned, password-gated 50-company demo is prepared separately; see the
 [hosted demo setup and validation](docs/hosted-demo.md). Deployment is pending.
 
+To continue development on another computer, follow the
+[new-machine handoff](docs/NEW_MACHINE_HANDOFF.md). The pinned demo data is
+included in Git; the full local corpus and private configuration are not.
+
 ## Eval results
 
 Local retrieval/answer eval over a 12-ticker SEC corpus (~6,259 chunks), offline
